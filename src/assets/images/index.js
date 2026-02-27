@@ -5,7 +5,7 @@ import homeslider2 from './home/homeSlider2.jpg';
 import homeslider3 from './home/homeslider3.jpg';
 import notfound from './404.jpg';
 import foodCircle from './home/foodCircle.png';
-import gifVideo from './home/shanpeImage.gif';
+// import gifVideo from './home/shanpeImage.gif';
 import wifiIcon from './icons/wifi.svg';
 import reservationIcon from './icons/reservation.svg';
 import takeawyaIcon from './icons/Takeaway.svg';
@@ -79,7 +79,7 @@ export const images = {
     homeslider3,
     notfound,
     foodCircle,
-    gifVideo,
+    // gifVideo,
     wifiIcon,
     reservationIcon,
     takeawyaIcon,
