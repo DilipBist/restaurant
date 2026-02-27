@@ -189,7 +189,7 @@ function Home() {
 
       {/* gif paly section  */}
       <section className="homePage_threeShape_image">
-        <img src={images.gifVideo} alt="GifVideo" />
+        <img src={images.gifVideo ? images.gifVideo : images.homeslider2} alt="GifVideo" className="object-fit-cover" />
       </section>
       {/* gif paly section  */}
 
